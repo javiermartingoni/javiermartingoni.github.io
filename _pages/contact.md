@@ -13,6 +13,6 @@ Do not hesitate to reach out about my research, potential collaborations, or any
 
 **Location**:  
 Technische Universität Berlin
-Institut für Mathematik
-Straße des 17. Juni 136
-10623 Berlin, Germany.
+Institut für Mathematik  
+Straße des 17. Juni 136  
+10623 Berlin, Germany
