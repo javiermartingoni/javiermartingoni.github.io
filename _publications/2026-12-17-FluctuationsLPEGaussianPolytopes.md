@@ -20,7 +20,7 @@ for $G_d(K_n)$ with Kolmogorov error at most
 $C_d(\log n)^{-(d-2)/4}(\log\log n)^d$. For $d\geq5$ we determine
 the order of the variance,
 
- $\var G_d(K_n)\asymp_d(\log n)^{(d-2)/2}.$
+ $\text{Var} G_d(K_n)\asymp_d(\log n)^{(d-2)/2}.$
 
 
 In dimension four the upper and lower bounds for the variance agree
