@@ -7,8 +7,8 @@ date: 2026-12-17 # Fecha provisional de la entrada, no de publicación.
 published: true
 venue: "arXiv preprint"
 authors: "Jointly with Joscha Prochno"
-paperurl: "https://arxiv.org/abs/2610.37066"
-citation: "Javier Martín Goñi, Joscha Prochno. &quot;Fluctuations of the lattice point enumerator of Gaussian polytopes.&quot; <i>arXiv preprint</i>. arXiv:2610.37066."
+paperurl: "https://arxiv.org/abs/2612.27146"
+citation: "Javier Martín Goñi, Joscha Prochno. &quot;Fluctuations of the lattice point enumerator of Gaussian polytopes.&quot; <i>arXiv preprint</i>. arXiv:2612.27146."
 ---
 
 <!-- more -->
